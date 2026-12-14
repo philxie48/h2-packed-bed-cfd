@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+numba
+pillow
+# optional, for NVIDIA GPUs: cupy-cuda12x

@@ -1,0 +1,39 @@
+{
+ "side": 160,
+ "device": {
+  "MultiProcessorCount": 46,
+  "ClockRate": 1762000,
+  "GlobalMemoryBusWidth": 192,
+  "MemoryClockRate": 14001000,
+  "SingleToDoublePrecisionPerfRatio": 64,
+  "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+ },
+ "cpu": {
+  "step": 362.7076999997371,
+  "cg_per_step": 39.470588235294116,
+  "predict": 16.687159999855794,
+  "divergence": 2.3559366668147654,
+  "apply + dot": 3.4132866664246344,
+  "cg_update + dot": 2.83786999983325,
+  "cg_direction": 1.2770733335249436,
+  "correct + max": 6.218540000069576,
+  "wrap": 0.07595999971575415,
+  "carry": 11.41917000010532,
+  "release (always CPU)": 7.567459999700077,
+  "memory GB/s": 71.66125723447801
+ },
+ "gpu": {
+  "step": 84.42818000039551,
+  "cg_per_step": 39.470588235294116,
+  "predict": 4.693653333136657,
+  "divergence": 0.49658333349119255,
+  "apply + dot": 0.7825866666583655,
+  "cg_update + dot": 1.1395100004544172,
+  "cg_direction": 0.2744500001426786,
+  "correct + max": 4.341413333410553,
+  "wrap": 0.11070999995960544,
+  "carry": 3.992856666445732,
+  "release (always CPU)": 15.943659999174999,
+  "memory GB/s": 402.19194613249846
+ }
+}
